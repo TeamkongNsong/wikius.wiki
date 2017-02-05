@@ -1,6 +1,6 @@
 # version
 
-## ■ 0.0.1
+## ■ 0.0.1 ✔️️
 ### 1. SignIn & SignOut & nickname
 1. Google 로그인, 로그아웃
 2. 환영합니다.
