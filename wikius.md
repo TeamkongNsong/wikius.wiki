@@ -10,8 +10,9 @@ Complete: ✔️️ Not yet: ❌ Afterwards: 💤
 
 ## ■ 0.0.2 (2017.02.08 ❌ )
 ### 2. Flag
-1. 구글 Maps 페이지
-2. Flag 박기
+1. 구글 Maps 페이지 ✔️️
+2. Flag 박기 ✔️️
+3. 앱 실행 시 현재 유저 위치로 지도 초기값 설정 ✔️️
 3. Flag_message 만들기
   - text 형식, UI는 얘기해볼 것.
 4. flag 유효 기간 주기적으로 확인하는 기능 - sleep으로.
