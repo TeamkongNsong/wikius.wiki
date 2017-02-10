@@ -24,6 +24,9 @@ Complete: ✔️️ Not yet: ❌ Afterwards: 💤
 6. flag 반경 범위 설정 - 0.2.5
  - 유저가 탭으로 다른 장소를 보고 있을 때 해당 장소의 flag 뜨는 정도.
  - 내 주의 flag 뜨는 반경 범위 설정
+ - flag박힌 주변만 보이도록.
+
+7. 검색 Tab
 
 ------------------------------------------------------------------
 
@@ -31,7 +34,9 @@ Complete: ✔️️ Not yet: ❌ Afterwards: 💤
 ## ■ 0.3.0 (2017.02.11 ❌ )
 ### 3. Profile
 1. Profile UI
+ -img, nickname, state message, 친구추가, 
 2. Profile Timeline
+ -
 3. 유저 flag 긁어오기
 4. 공개 범위 설정(프로필, 핀에 관한).
 
