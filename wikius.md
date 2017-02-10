@@ -36,7 +36,8 @@ Complete: ✔️️ Not yet: ❌ Afterwards: 💤
 1. Profile UI
  -img, nickname, state message, 친구추가, 
 2. Profile Timeline
- -
+ - 글 쓰기
+ - 글 누르면 해당 지도로 이동
 3. 유저 flag 긁어오기
 4. 공개 범위 설정(프로필, 핀에 관한).
 
