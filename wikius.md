@@ -49,7 +49,7 @@ Complete: ✔️️ Not yet: ❌ Afterwards: 💤
 
 ## ■ 0.5.0 ❌
 ### 5. CSS
-1. version 0.0.4까지 CSS 입히기
+1. version 0.4.0까지 CSS 입히기
 
 ## ■ 0.6.0 ❌
 ### 6. 파티
