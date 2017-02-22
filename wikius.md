@@ -52,8 +52,8 @@ Complete: ✔️️ Not yet: ❌ Afterwards: 💤
 3. 친구 검색
 
 ## ■ 0.5.0 ❌
-### 5. CSS
-1. version 0.4.0까지 CSS 입히기
+### 5. STYLE
+1. version 0.4.0까지 STYLE 입히기
 
 ## ■ 0.6.0 ❌
 ### 6. 파티
@@ -62,3 +62,6 @@ Complete: ✔️️ Not yet: ❌ Afterwards: 💤
 3. 파티 가입 신청
 4. 파티 해산
 5. Trarcking
+
+## ■ 0.7.0 ❌
+### 7. 채팅
