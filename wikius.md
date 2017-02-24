@@ -60,10 +60,12 @@ Complete: ✔️️ Not yet: ❌ Afterwards: 💤
 
 ## ■ 0.5.0
 ### 5. 채팅
+1. 채팅방 구현
+2. socket.io - 서버, 클라이언트 구축
 
 ## ■ 0.6.0 ❌
 ### 6. STYLE
-1. version 0.4.0까지 STYLE 입히기
+1. version 0.5.0까지 STYLE 입히기
 
 ## ■ 0.7.0 ~ 1.0.0 ❌
 ### 7. Refactoring & Catch Error
@@ -78,13 +80,13 @@ Complete: ✔️️ Not yet: ❌ Afterwards: 💤
  3) Flag setting, profile setting, 공개 범위 설정 등.
 
 2. 교류
- - 채팅방 구현
-   : soket.io
+ - 채팅방 기능 강화
  - 댓글, 좋아요
  - 팔로우
  - 파티
   : 트래킹
  - 그룹
+  : 페이스북 페이지, 카카오 페이지 (추~~후)
 
 3. 깃발
  1) 친구, 파티, 그룹 등 깃발의 다양화
