@@ -1,4 +1,11 @@
 # version
+# description:
+ 버전 1.0.0까지는 깃발의 기능에 중점을 두고 기능 구현 중.
+ 이번 프로젝트 이후에도 앱 확장 계획 있음.
+ 후에 beta버전 release를 목표로 함.
+release를 한 후에는 파티(일회성), 그룹(ex-페이스북 페이지, 카카오페이지)에 따른 분류 확장 계획 중.
+
+
 
 Complete: ✔️️ Not yet: ❌ Afterwards: 💤
 
@@ -50,19 +57,35 @@ Complete: ✔️️ Not yet: ❌ Afterwards: 💤
 1. 친구 리스트업 ✔️️
 2. 친구추가 ✔️️
 3. 친구 검색 ✔️️
-4. 채팅 ❌
 
-## ■ 0.5.0 ❌
-### 5. STYLE
+## ■ 0.5.0
+### 5. 채팅
+
+## ■ 0.6.0 ❌
+### 6. STYLE
 1. version 0.4.0까지 STYLE 입히기
 
-## ■ 0.6.0 ~ 1.0.0 ❌
-### 6. refactoring과 코드 성능 최적화.
+## ■ 0.7.0 ~ 1.0.0 ❌
+### 7. Refactoring & Catch Error
+1. refactoring
+2. catch error
 
 ## ■ After Release ❌
-### 6.
-1. 파티장
-2. 파티 초대
-3. 파티 가입 신청
-4. 파티 해산
-5. Trarcking
+### 분류
+1. 앱
+ 1) push notification
+ 2) tutorial
+ 3) Flag setting, profile setting, 공개 범위 설정 등.
+
+2. 교류
+ - 채팅방 구현
+   : soket.io
+ - 댓글, 좋아요
+ - 팔로우
+ - 파티
+  : 트래킹
+ - 그룹
+
+3. 깃발
+ 1) 친구, 파티, 그룹 등 깃발의 다양화
+  : 깃발 색깔, 모양 등 분류.
