@@ -56,8 +56,11 @@ Complete: ✔️️ Not yet: ❌ Afterwards: 💤
 ### 5. STYLE
 1. version 0.4.0까지 STYLE 입히기
 
-## ■ 0.6.0 ❌
-### 6. 파티
+## ■ 0.6.0 ~ 1.0.0 ❌
+### 6. refactoring과 코드 성능 최적화.
+
+## ■ After Release ❌
+### 6.
 1. 파티장
 2. 파티 초대
 3. 파티 가입 신청
