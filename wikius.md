@@ -70,12 +70,12 @@ Complete: ✔️️ Not yet: ❌ Afterwards: 💤
 
 ## ■ After Release ❌
 ### 분류
-1. 앱
+###1. 앱
  - push notification
  - tutorial
  - Flag setting, profile setting, 공개 범위 설정 등.
 
-2. 교류
+###2. 교류
  - 채팅방 기능 강화
  - 댓글, 좋아요
  - 팔로우
@@ -84,6 +84,6 @@ Complete: ✔️️ Not yet: ❌ Afterwards: 💤
  - 그룹
   : ex)페이스북 페이지, 카카오 스토리(추~~후)
 
-3. 깃발
+###3. 깃발
  - 친구, 파티, 그룹 등 깃발의 다양화
   : 깃발 색깔, 모양 등 분류.
